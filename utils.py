@@ -5,7 +5,10 @@ import numpy as np
 import re
 
 ## Static Parameters
-MODEL_PATH = "Model/bert-base-uncased-sentiment-analysis-sst2"
+# MODEL_PATH = "Model/bert-base-uncased-sentiment-analysis-sst2"
+# Use the model name from the Hugging Face Hub instead of a local path
+MODEL_PATH = "textattack/bert-base-uncased-SST-2"
+
 
 
 
@@ -215,4 +218,5 @@ def display_sentiment(sentiment_label):
 def final_output_sentiment_score(text):
     sentiment_score, sentiment_label =sentiment_score_calculation(text)
     display_message_2= display_sentiment(sentiment_label)
+
     return display_message_2, sentiment_score
